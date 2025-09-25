@@ -3,10 +3,10 @@ import { Document, Page, Text, View, StyleSheet, Font, PDFDownloadLink } from '@
 import { Button } from './ui/button';
 import { Download } from 'lucide-react';
 
-// Register fonts for better PDF rendering
+// Register fonts for better PDF rendering (using TTF instead of WOFF2 for better compatibility)
 Font.register({
   family: 'Inter',
-  src: 'https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyeMZhrib2Bg-4.woff2',
+  src: 'https://fonts.gstatic.com/s/inter/v12/UcC73FwrK3iLTeHuS_fvQtMwCp50KnMa1ZL7.ttf',
 });
 
 // PDF Styles for different templates
