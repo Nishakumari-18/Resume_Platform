@@ -15,9 +15,6 @@ Full-stack demo project for the **Full Stack Developer **.
 - Download resume as PDF  
 - Dashboard to manage resumes  
 
-## 🔑 Demo Login  
-- Email: hire-me@anshumat.org  
-- Password: HireMe@2025!  
 
 ## 📌 API Endpoints  
 - `POST /auth/signup` → Register  
