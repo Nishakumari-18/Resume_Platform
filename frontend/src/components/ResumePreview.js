@@ -12,7 +12,7 @@ const createStyles = (template) => {
       flexDirection: 'column',
       backgroundColor: '#ffffff',
       padding: 50,
-      fontFamily: 'Inter',
+      fontFamily: 'Helvetica',
       fontSize: 10,
       lineHeight: 1.4,
     },
